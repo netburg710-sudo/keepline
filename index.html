@@ -12,19 +12,19 @@
 <div class="row"><span class="tag no">STOPPED</span>rm -rf ~ would delete your home folder</div>
 <div class="put"><span>Codex deleted 41 files · 2 min ago</span><b>Put back</b></div></div></div>
 <section id="how"><h2>Code as usual. Keepline watches the AI.</h2><p class="sub">No config files to edit. Keepline finds your AI coding tools and connects to them.</p>
-<div class="grid3"><div class="card"><div class="n">1</div><h3>It saves first</h3><p>Before the AI edits a file, or runs a command Keepline recognizes as changing files, it saves what's about to change. That includes files git ignores, like .env, when the AI edits or deletes them directly. Folders that aren't git projects need to be added in Keepline first.</p></div>
-<div class="card"><div class="n">2</div><h3>Risky commands wait</h3><p>Commands like rm -rf ~ are stopped, and unclear ones are held for your OK, with a plain explanation. Keepline reads the command itself, so a delete hidden inside a script file can get past it.</p></div>
-<div class="card"><div class="n">3</div><h3>One click puts it back</h3><p>Pick the AI action that went wrong and undo it. Preview the changes first. Free keeps your last 3 saves per project; PRO keeps every save.</p></div></div></section>
+<div class="grid3"><div class="card"><div class="n">1</div><h3>It saves first</h3><p>Before the AI edits a file, or runs a command that may change files, Keepline saves what has changed. Small settings files that git ignores, like .env (up to 256 KB), are saved too. In folders that aren't git projects, files the AI edits are saved and delete commands wait for your OK. Add the folder in Keepline to protect all of it. Files directly in your user folder aren't saved.</p></div>
+<div class="card"><div class="n">2</div><h3>Risky commands wait</h3><p>Commands like rm -rf ~ are stopped, and unclear ones are held for your OK, with a plain explanation. Keepline also reads the script files a command runs, but a delete hidden in a build setting, a variable or a very large script can still get past it.</p></div>
+<div class="card"><div class="n">3</div><h3>One click puts it back</h3><p>Pick the AI action that went wrong and undo it. Preview the changes first. Free keeps your last 3 full saves per project, plus every file an AI changed for 7 days. PRO keeps every save, up to your storage limit.</p></div></div></section>
 <section><h2>What it catches</h2><p class="sub">The accidents every AI coder has had at least once.</p>
-<ul class="catch"><li><code>rm -rf</code> in the wrong folder</li><li><code>git reset --hard</code> and <code>git clean</code> wiping uncommitted work (saved first, so you can undo it)</li><li>A "refactor" that rewrites 40 files you didn't ask about</li><li>Files git can't bring back, like <code>.env</code>, when the AI edits or deletes them directly</li><li>Many files deleted or scrambled within seconds</li><li>A <code>cd</code> followed by a delete that lands somewhere else</li></ul>
+<ul class="catch"><li><code>rm -rf</code> in the wrong folder</li><li><code>git reset --hard</code> and <code>git clean</code> wiping uncommitted work (saved first, so you can undo it)</li><li>A "refactor" that rewrites 40 files you didn't ask about</li><li>Small settings files git can't bring back, like <code>.env</code></li><li>Many files deleted or scrambled within seconds</li><li>A <code>cd</code> followed by a delete that lands somewhere else</li></ul>
 <div class="tools"><span>Claude Code</span><span>OpenAI Codex CLI</span><span>GitHub Copilot CLI</span></div></section>
 <section id="pricing"><h2>Free protects you. PRO keeps everything.</h2><p class="sub">Try PRO free for 7 days. The trial starts the first time you use a PRO feature.</p>
 <table><thead><tr><th></th><th>Free</th><th>PRO</th></tr></thead><tbody>
-<tr><td>Saves before AI edits and recognized file-changing commands</td><td><span class="y">✓</span></td><td><span class="y">✓</span></td></tr>
+<tr><td>Saves before AI edits and commands that may change files</td><td><span class="y">✓</span></td><td><span class="y">✓</span></td></tr>
 <tr><td>Stops risky commands</td><td><span class="y">✓</span></td><td><span class="y">✓</span></td></tr>
 <tr><td>Mass delete and mass damage alerts</td><td><span class="y">✓</span></td><td><span class="y">✓</span></td></tr>
-<tr><td>Undo AI mistakes</td><td>From your last 3 saves</td><td><span class="y">✓</span></td></tr>
-<tr><td>Save points kept per project</td><td>Last 3 + 1 full</td><td>All</td></tr>
+<tr><td>Undo AI mistakes</td><td>Every AI-changed file for 7 days</td><td><span class="y">✓</span></td></tr>
+<tr><td>Save points kept per project</td><td>Last 3 full saves + 7 days of AI-changed files</td><td>All</td></tr>
 <tr><td>Projects</td><td>Unlimited</td><td>Unlimited</td></tr>
 <tr><td>Folders outside projects</td><td>1</td><td>Unlimited</td></tr>
 <tr><td>Put a whole project back to any time</td><td></td><td><span class="y">✓</span></td></tr>
@@ -40,7 +40,7 @@
 <div class="card"><h3>Direct download (.exe)</h3><p>Windows may show "Windows protected your PC" because the installer isn't code-signed yet. Click <b>More info</b>, then <b>Run anyway</b>. Or use the Store version to skip this step.</p><p><a class="btn btn-ghost" href="download.html">Download .exe</a></p></div></div></section>
 <section id="faq"><h2>Questions</h2>
 <details><summary>Does Keepline upload my code?</summary><p>No. Saves are stored on your PC (PRO can also copy them to a drive or folder you choose). Keepline goes online only to check a PRO license key, and the direct download checks for updates.</p></details>
-<details><summary>Will it slow down my AI tool?</summary><p>Keepline saves only the files a command is about to touch, so most checks take a moment. The first save of a new project runs in the background.</p></details>
+<details><summary>Will it slow down my AI tool?</summary><p>Most checks take a few hundredths of a second. Before commands it can't read, such as build scripts, Keepline first looks for changed files, which takes longer in big projects. The first save of a new project runs in the background.</p></details>
 <details><summary>Is it a backup program?</summary><p>No. Keepline keeps the history of what AI tools changed. Keep using your regular backup for the whole PC.</p></details>
 <details><summary>What happens when my year of updates ends?</summary><p>Nothing stops. Keepline and your PRO features keep working on the version you have. You just don't get newer versions until you renew.</p></details>
 <details><summary>Can I use it on more than one PC?</summary><p>One PRO key works on 3 PCs. Moving to a new PC? Email us and we'll free a slot.</p></details>
