@@ -5,25 +5,25 @@
 <div class="hero"><div><h1>An undo button for AI&nbsp;coding.</h1>
 <p class="lead">Keepline saves your files right before Claude Code, Codex or GitHub Copilot CLI change them, stops risky commands, and puts everything back in one click.</p>
 <div class="cta"><a class="btn btn-main" href="store.html">Get it from Microsoft Store</a><a class="btn btn-ghost" href="#pricing">See PRO pricing</a></div>
-<p class="small">Free for Windows 10 and 11 · Your files never leave your PC</p></div>
+<p class="small">Free for Windows 10 and 11 · We never receive your files</p></div>
 <div class="term" aria-label="Example of what Keepline does">
 <div class="row"><span class="tag ok">SAVED</span>Claude Code edited 3 files in src/</div>
-<div class="row"><span class="tag ask">ASK</span>git reset --hard would discard 12 changes</div>
+<div class="row"><span class="tag ok">SAVED</span>git reset --hard: 12 changes saved first, so you can undo it</div>
 <div class="row"><span class="tag no">STOPPED</span>rm -rf ~ would delete your home folder</div>
 <div class="put"><span>Codex deleted 41 files · 2 min ago</span><b>Put back</b></div></div></div>
 <section id="how"><h2>Code as usual. Keepline watches the AI.</h2><p class="sub">No config files to edit. Keepline finds your AI coding tools and connects to them.</p>
-<div class="grid3"><div class="card"><div class="n">1</div><h3>It saves first</h3><p>Before the AI edits a file or runs a command, Keepline saves what's about to change, even files git ignores, like .env.</p></div>
-<div class="card"><div class="n">2</div><h3>Risky commands wait</h3><p>Commands that delete or overwrite a lot are stopped or held for your OK, with a plain explanation.</p></div>
-<div class="card"><div class="n">3</div><h3>One click puts it back</h3><p>Pick the AI action that went wrong and undo it. Preview the changes first. Undoing AI mistakes is always free.</p></div></div></section>
+<div class="grid3"><div class="card"><div class="n">1</div><h3>It saves first</h3><p>Before the AI edits a file, or runs a command Keepline recognizes as changing files, it saves what's about to change. That includes files git ignores, like .env, when the AI edits or deletes them directly. Folders that aren't git projects need to be added in Keepline first.</p></div>
+<div class="card"><div class="n">2</div><h3>Risky commands wait</h3><p>Commands like rm -rf ~ are stopped, and unclear ones are held for your OK, with a plain explanation. Keepline reads the command itself, so a delete hidden inside a script file can get past it.</p></div>
+<div class="card"><div class="n">3</div><h3>One click puts it back</h3><p>Pick the AI action that went wrong and undo it. Preview the changes first. Free keeps your last 3 saves per project; PRO keeps every save.</p></div></div></section>
 <section><h2>What it catches</h2><p class="sub">The accidents every AI coder has had at least once.</p>
-<ul class="catch"><li><code>rm -rf</code> in the wrong folder</li><li><code>git reset --hard</code> and <code>git clean</code> wiping uncommitted work</li><li>A "refactor" that rewrites 40 files you didn't ask about</li><li>Files git can't bring back, like <code>.env</code></li><li>Many files deleted or scrambled within seconds</li><li>A <code>cd</code> followed by a delete that lands somewhere else</li></ul>
+<ul class="catch"><li><code>rm -rf</code> in the wrong folder</li><li><code>git reset --hard</code> and <code>git clean</code> wiping uncommitted work (saved first, so you can undo it)</li><li>A "refactor" that rewrites 40 files you didn't ask about</li><li>Files git can't bring back, like <code>.env</code>, when the AI edits or deletes them directly</li><li>Many files deleted or scrambled within seconds</li><li>A <code>cd</code> followed by a delete that lands somewhere else</li></ul>
 <div class="tools"><span>Claude Code</span><span>OpenAI Codex CLI</span><span>GitHub Copilot CLI</span></div></section>
 <section id="pricing"><h2>Free protects you. PRO keeps everything.</h2><p class="sub">Try PRO free for 7 days. The trial starts the first time you use a PRO feature.</p>
 <table><thead><tr><th></th><th>Free</th><th>PRO</th></tr></thead><tbody>
-<tr><td>Saves before every AI edit and command</td><td><span class="y">✓</span></td><td><span class="y">✓</span></td></tr>
+<tr><td>Saves before AI edits and recognized file-changing commands</td><td><span class="y">✓</span></td><td><span class="y">✓</span></td></tr>
 <tr><td>Stops risky commands</td><td><span class="y">✓</span></td><td><span class="y">✓</span></td></tr>
 <tr><td>Mass delete and mass damage alerts</td><td><span class="y">✓</span></td><td><span class="y">✓</span></td></tr>
-<tr><td>Put back AI mistakes</td><td>Always free</td><td><span class="y">✓</span></td></tr>
+<tr><td>Undo AI mistakes</td><td>From your last 3 saves</td><td><span class="y">✓</span></td></tr>
 <tr><td>Save points kept per project</td><td>Last 3 + 1 full</td><td>All</td></tr>
 <tr><td>Projects</td><td>Unlimited</td><td>Unlimited</td></tr>
 <tr><td>Folders outside projects</td><td>1</td><td>Unlimited</td></tr>
@@ -32,8 +32,8 @@
 <tr><td>Open an old version in a new folder</td><td></td><td><span class="y">✓</span></td></tr>
 <tr><td>Scheduled saves and weekly AI report</td><td></td><td><span class="y">✓</span></td></tr>
 <tr><td>PCs per key</td><td></td><td>3</td></tr></tbody></table>
-<div class="price"><div class="card" id="buy-pro"><div class="big">$29 <small>once</small></div><p>Use PRO forever, with 1 year of new versions. Then <a href="https://netburg.gumroad.com/l/keepline-updates">$19/year</a> if you want newer versions. Skip it and everything keeps working.</p><p><a class="btn btn-main" href="https://netburg.gumroad.com/l/keepline-pro">Buy PRO</a></p></div>
-<div class="card" id="buy-monthly"><div class="big">$3.99 <small>/ month</small></div><p>Every PRO feature, always the latest version. Cancel any time.</p><p><a class="btn btn-ghost" href="https://netburg.gumroad.com/l/keepline-monthly">Go monthly</a></p></div></div>
+<div class="price"><div class="card" id="buy-pro"><div class="big">$29 <small>once</small></div><p>Use PRO forever, with 1 year of new versions. Then <a href="https://netburg.gumroad.com/l/keepline-updates">$19/year</a> if you want newer versions (renews yearly until you cancel). Skip it and everything keeps working.</p><p><a class="btn btn-main" href="https://netburg.gumroad.com/l/keepline-pro">Buy PRO</a></p></div>
+<div class="card" id="buy-monthly"><div class="big">$3.99 <small>/ month</small></div><p>Every PRO feature, always the latest version. Renews automatically every month until you cancel. Cancel any time with the "Manage membership" link in your Gumroad receipt email; PRO stays on until the end of the period you paid for.</p><p><a class="btn btn-ghost" href="https://netburg.gumroad.com/l/keepline-monthly">Go monthly</a></p></div></div>
 <p class="small">30-day money-back guarantee. <a href="refund.html">Refund policy</a></p></section>
 <section id="install"><h2>Install</h2><div class="inst">
 <div class="card"><h3>Microsoft Store (recommended)</h3><p>Signed by Microsoft, installs without warnings and updates itself.</p><p><a class="btn btn-main" href="store.html">Get it from Microsoft Store</a></p></div>
@@ -44,6 +44,7 @@
 <details><summary>Is it a backup program?</summary><p>No. Keepline keeps the history of what AI tools changed. Keep using your regular backup for the whole PC.</p></details>
 <details><summary>What happens when my year of updates ends?</summary><p>Nothing stops. Keepline and your PRO features keep working on the version you have. You just don't get newer versions until you renew.</p></details>
 <details><summary>Can I use it on more than one PC?</summary><p>One PRO key works on 3 PCs. Moving to a new PC? Email us and we'll free a slot.</p></details>
+<details><summary>How do I cancel a subscription?</summary><p>Open your Gumroad receipt email and click "Manage membership", then "Cancel membership". You can also do it from your Gumroad library if you have a Gumroad account. Your PRO features stay on until the end of the period you already paid for.</p></details>
 <details><summary>How do I uninstall it?</summary><p>Uninstall from Windows Settings. Keepline removes only its own entries from your AI tools' settings. Store version: open Keepline → Settings → Disconnect all tools first.</p></details>
 <p class="small">Something else? <a href="mailto:netburg710@gmail.com">netburg710@gmail.com</a></p></section>
-</main><footer><div class="wrap">© 2026 JPwork · <a href="privacy.html">Privacy</a><a href="eula.html">License terms</a><a href="refund.html">Refunds</a><a href="mailto:netburg710@gmail.com">netburg710@gmail.com</a><br>Claude, Codex and GitHub Copilot are trademarks of their owners. Keepline is not affiliated with Anthropic, OpenAI or GitHub.</div></footer><!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "492694be19cc42f09870a8b2cdc16a46"}'></script><!-- End Cloudflare Web Analytics --></body></html>
+</main><footer><div class="wrap">© 2026 JPwork (seller: Jinpyo Hong, Republic of Korea) · <a href="privacy.html">Privacy</a><a href="eula.html">License terms</a><a href="refund.html">Refunds</a><a href="mailto:netburg710@gmail.com">netburg710@gmail.com</a><br>Claude, Codex and GitHub Copilot are trademarks of their owners. Keepline is not affiliated with Anthropic, OpenAI or GitHub.</div></footer><!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "492694be19cc42f09870a8b2cdc16a46"}'></script><!-- End Cloudflare Web Analytics --></body></html>
