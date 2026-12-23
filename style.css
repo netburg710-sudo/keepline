@@ -35,4 +35,6 @@ th:not(:first-child),td:not(:first-child){text-align:center;width:22%}thead th{c
 details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:12px}summary{cursor:pointer;font-weight:600}details p{color:var(--mute);margin:10px 0 0}
 footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mute);font-size:14px}footer a{color:var(--mute);margin-right:16px}
 .doc{max-width:760px;padding:40px 24px 80px;margin:0 auto}.doc h1{font-size:40px}.doc h2{font-size:24px;margin-top:36px}.doc p,.doc li{color:#C9D1DB}
+.demo{display:block;width:100%;height:auto;aspect-ratio:16/9;border:1px solid var(--line);border-radius:18px;background:var(--panel)}
+.shots{margin-top:20px}.shots figure{margin:0}.shots img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px}.shots figcaption{color:var(--mute);font-size:15px;margin-top:12px}.shots b{color:var(--ink)}
 @media(max-width:860px){.hero,.grid3,.catch,.price,.inst{grid-template-columns:1fr}.hero{min-height:auto;padding-top:32px}nav .links a:not(.keep){display:none}section{padding:64px 0}}
